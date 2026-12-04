@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Sports Club Login</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #134e5e, #71b280);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box {
+            background: white;
+            padding: 30px;
+            width: 300px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #134e5e;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px;
+        }
+
+        button {
+            width: 95%;
+            padding: 12px;
+            background: #134e5e;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h1>🏆 Sports Club</h1>
+
+        <p>Login to continue</p>
+
+        <input type="text" id="username"
+               placeholder="Enter Username">
+
+        <input type="password" id="password"
+               placeholder="Enter Password">
+
+        <button onclick="login()">
+            Login
+        </button>
+
+    </div>
+
+
+    <script>
+
+        function login() {
+
+            let username =
+                document.getElementById("username").value;
+
+            let password =
+                document.getElementById("password").value;
+
+            if (username == "" || password == "") {
+
+                alert("Please enter username and password");
+
+            }
+            else {
+
+                window.location.href = "sports.html";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
